@@ -1,0 +1,11 @@
+# Python dependencies (also installed by `pip install -e .`).
+# Install PyTorch for your CUDA version first; gsplat and pointops are built separately (see README).
+torch>=2.4
+torchvision
+numpy
+pillow
+timm>=1.0
+huggingface_hub
+safetensors
+transformers
+pytest

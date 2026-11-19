@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drivewild3r"
+version = "0.1.0"
+description = "Feed-forward 3D Gaussian Splatting for multi-traversal driving scenes"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4",
+    "torchvision",
+    "numpy",
+    "pillow",
+    "timm>=1.0",
+    "huggingface_hub",
+    "safetensors",
+    "transformers",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+bench = ["lpips", "opencv-python-headless"]
+
+[project.scripts]
+drivewild3r = "drivewild3r.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["drivewild3r*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

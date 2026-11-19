@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+.vscode/
+.idea/
+
+# weights and results
+checkpoints/*
+!checkpoints/README.md
+outputs/
+*.ckpt
+*.pth
+*.pt
+*.ply
+
+# pointops build
+third_party/pointops/build/
+third_party/pointops/dist/
+third_party/pointops/*.egg-info/
